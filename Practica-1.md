@@ -75,3 +75,14 @@ La tienda creada a través de nodejs es una tienda de guitarras. Podemos navegar
 Para arrancar la tienda tenemos en primer lugar que descargar la carpeta de la [práctica1](https://github.com/TheChupacabras/LTAW-Practicas/tree/main/P1). Una vez descargada accedemos a la ubicación con el terminal. Dentro de la ubicación de la carpeta ejecutamos en el terminal: 
      
       node tienda.js
+
+Una vez ejecutado el servidor para acceder a la web lo hacemos através de la url http://127.0.0.1:9090/ en el navegador web.
+![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P1/wiki/MainWiki.JPG)
+
+Dentro de la pagina web podemos seleccionar las diferentes paginas pinchando sobre las fotos y la barra de tareas.
+
+![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P1/wiki/GuitarraWiki.JPG)
+
+En caso de acceder a una pagina que no exista o una pagina cuya función aun no se ha desarrollado nos trasportará a la página de error.
+
+![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P1/wiki/ErrorWiki.JPG)
