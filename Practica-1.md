@@ -1,5 +1,7 @@
 # Practica 1
 
+![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P1/wiki/MainWiki.JPG)
+
 ## Introducción:
 
 Practica número 1 de la asignatura laboratorios de tecnologías audiovisuales en la web.
