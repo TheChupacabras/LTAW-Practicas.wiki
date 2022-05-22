@@ -1,5 +1,7 @@
 # Practica 4
 
+![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P4/wiki/App.JPG)
+
 ## Introducción
 En la practica 4 gracias a  Electron vamos a convertir el servidor de chat de la práctica 3 en una aplicación nativa. El objetivo será que personas sin muchos conocimientos puedan descargarse esta app para sus plataformas, ejecutarla y ya tendrán el chat disponible para conectarse desde los dispositivos de su red privada: móviles, portátiles, tablets... y chatear entre ellos en su casa.
 
