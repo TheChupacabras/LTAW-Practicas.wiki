@@ -86,3 +86,6 @@ Dentro de la pagina web podemos seleccionar las diferentes paginas pinchando sob
 En caso de acceder a una pagina que no exista o una pagina cuya función aun no se ha desarrollado nos trasportará a la página de error.
 
 ![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P1/wiki/ErrorWiki.JPG)
+
+### Mejoras:
+* Se ha añadido estilo a cada página web con html/CSS
