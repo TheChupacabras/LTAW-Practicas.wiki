@@ -1,5 +1,7 @@
 # Practica 3
 
+![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P3/wiki/chat.JPG)
+
 ## Introducción
 En esta práctica vamos a programar una aplicación Web de Chat, utilizando websockets a través de la biblioteca Socket.io
 
@@ -108,6 +110,8 @@ Por ultimo están los eventos de mensaje en el chat. Los mensajes son visibles p
      }
     });
 
+![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P3/wiki/Comandos.JPG)
+
 El archivo js correspondiente a la configuración del cliente se encuentra en la carpeta **public** y se llama **chat-client.js**.
 El archivo comienza con la inicialización de los elementos html y el audio que se reproduce al recibir un mensaje 
 
@@ -117,7 +121,13 @@ El archivo comienza con la inicialización de los elementos html y el audio que 
     const nickname = document.getElementById("nick");
     const music = new Audio('meow.mp3');
 
-Posteriormente se solicita al cliente el nombre de usuario con el que identificarse para su posterior envio al servidor. Además 2e crea el websocket para la comunicación entre servidor y cliente y se configura el envío de mensajes por parte del cliente.
+Posteriormente se solicita al cliente el nombre de usuario con el que identificarse para su posterior envio al servidor.
+
+![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P3/wiki/nick.JPG)
+
+Además 2e crea el websocket para la comunicación entre servidor y cliente y se configura el envío de mensajes por parte del cliente.
+
+
 
     var nick = prompt("Escriba su nick");
     console.log(nick);
