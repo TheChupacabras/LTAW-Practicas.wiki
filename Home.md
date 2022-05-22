@@ -5,7 +5,7 @@
 ![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P0/dancingcat.gif)
 
 ### Indice:
-[Sobre mi](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/_edit#sobre-mi)
+[Sobre mi](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/autor)
 
 [Hardware](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/_edit#hardware-utilizado)
 
