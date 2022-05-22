@@ -6,8 +6,11 @@
 
 ### Indice:
 [Sobre mi](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/_edit#sobre-mi)
+
 [Hardware](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/_edit#hardware-utilizado)
+
 [Enlances](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/_edit#enlaces)
+
 [Autor](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/_edit#autor)
 
 ### Sobre mi:
