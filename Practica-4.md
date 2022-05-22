@@ -26,3 +26,57 @@ Después se procede a la obtención de elementos del archivo html.
      const info5 = document.getElementById("info5");
      const info6 = document.getElementById("info6");
      const print = document.getElementById("print");
+
+Se procede a acceder a la API para obtener la información del sistema.
+
+    info1.textContent = process.versions.node;
+    info2.textContent = process.versions.electron;
+    info3.textContent = process.cwd();
+    info4.textContent = process.versions.chrome;
+
+Se configura el botón que al pulsarlo genera un mensaje de prueba.
+
+     btn_test.onclick = () => {
+     display.innerHTML += "TEST! ";
+     electron.ipcRenderer.invoke('test', "Mensaje de prueba");
+     console.log("Botón apretado!");
+     }
+
+recibimos los mensajes del proceso MAIN.
+     electron.ipcRenderer.on('print', (event, message) => {
+       console.log("Recibido: " + message);
+       print.textContent = message;
+       });
+
+Obtención de la URL del chat server.
+
+     electron.ipcRenderer.on('ip', (event, address) => {
+       info6.textContent = address;
+       console.log(address);
+     });
+
+Obtención del número de usuarios.
+  
+    electron.ipcRenderer.on('usuario', (event, usuario) => {
+      info5.textContent = usuario;
+      console.log(usuario);
+    });
+ 
+Impresión de mensajes en el display.
+
+    electron.ipcRenderer.on('msg', (event, msg) => {
+      display.innerHTML += msg + "<br>";
+      });
+
+## Manual de usuario.
+
+Descarga la carpeta de la [Practica 4](https://github.com/TheChupacabras/LTAW-Practicas/tree/main/P4/Version-10) y dirígete con un terminal a la ubicación de la carpeta.
+
+1. Instala los modulos necesarios con **npm install**
+
+2. Ejecuta **npm start**
+
+Una vez la aplicación en funcionamiento nos mostrará distintos datos de interés, entre ellos el link de acceso al chat-server. Nuestra aplicación también mostrará todos los mensajes que lleguen al chat server.
+
+## Mejoras
+Se han implementado diferentes mejoras visuales a la aplicación.
