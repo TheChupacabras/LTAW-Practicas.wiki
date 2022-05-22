@@ -82,3 +82,4 @@ Una vez la aplicación en funcionamiento nos mostrará distintos datos de inter�
 
 ## Mejoras
 Se han implementado diferentes mejoras visuales a la aplicación.
+Se ha implementado el apartado dirección que permite ver el directorio del archivo
