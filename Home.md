@@ -4,6 +4,12 @@
 
 ![](https://github.com/TheChupacabras/LTAW-Practicas/blob/main/P0/dancingcat.gif)
 
+### Indice:
+[Sobre mi](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/_edit#sobre-mi)
+[Hardware](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/_edit#hardware-utilizado)
+[Enlances](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/_edit#enlaces)
+[Autor](https://github.com/TheChupacabras/LTAW-Practicas/wiki/Home/_edit#autor)
+
 ### Sobre mi:
 
 Mi nombre es Álvaro Delgado, estudiante de ingeniería en sistemas audiovisuales y multimedia. Además de gustarme los gatos se programar en los siguientes lenguajes de programación:
